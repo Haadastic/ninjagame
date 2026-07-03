@@ -1,0 +1,8 @@
+__pycache__/
+*.pyc
+build/
+.DS_Store
+*.apk
+*.tar.gz
+config.bat
+node_modules
